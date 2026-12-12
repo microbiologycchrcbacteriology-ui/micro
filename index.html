@@ -1,0 +1,6 @@
+
+<script>
+fetch("url.txt")
+  .then(r => r.text())
+  .then(url => location.href = url.trim());
+</script>
